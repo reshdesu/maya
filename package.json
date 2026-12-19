@@ -23,7 +23,7 @@
     "@react-three/drei": "^9.88.0",
     "cannon-es": "^0.20.0",
     "@react-three/cannon": "^6.6.0",
-    "react-router-dom": "^6.18.0",
+    "react-router-dom": "^6.30.6",
     "clsx": "^2.0.0",
     "lucide-react": "^0.292.0"
   },
@@ -38,9 +38,9 @@
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.0",
     "typescript": "^5.0.2",
-    "vite": "^4.4.5",
-    "vitest": "^0.34.0",
-    "@vitest/ui": "^0.34.0"
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2",
+    "@vitest/ui": "^5.1.2"
   },
   "keywords": [
     "3d",
